@@ -1,0 +1,193 @@
+/* --- Nouveaux Styles Spécifiques au Catalogue --- */
+
+.catalogue-page {
+    padding: 20px 0;
+}
+
+.catalogue-page h2 {
+    text-align: center;
+    padding-bottom: 20px;
+    font-family: 'Montserrat', sans-serif; /* Application de la police suggérée */
+}
+
+/* Style de la Barre de Filtres */
+.filter-bar {
+    text-align: right; /* Aligne le filtre à droite */
+    padding: 0 20px 20px 20px;
+}
+
+.filter-bar select {
+    padding: 8px;
+    border: 1px solid #38e07b;
+    border-radius: 5px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* 1. Base Grid pour Mobile (1 colonne) */
+.ebook-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Une colonne */
+    gap: 30px; 
+    padding: 20px;
+}
+
+/* Style général des cartes de livre */
+.ebook-card {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    display: flex; /* Utilise flex pour aligner le contenu verticalement si besoin */
+    flex-direction: column;
+}
+
+.ebook-card img {
+    width: 100%;
+    max-width: 200px; /* Limite la largeur des couvertures */
+    height: auto;
+    border-radius: 5px;
+    margin: 0 auto 10px auto; /* Centre l'image */
+}
+
+.ebook-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.ebook-card .author {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.ebook-card .price {
+    font-weight: bold;
+    color: #38e07b;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.ebook-card .summary {
+    font-size: 0.9em;
+    color: #444;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Permet aux résumés de différentes longueurs de ne pas décaler les boutons */
+}
+
+.ebook-card .cta-button {
+    /* Style du bouton "Commander" */
+    display: block; 
+    margin-top: auto; /* Pousse le bouton vers le bas de la carte */
+    padding: 10px;
+    background-color: #38e07b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* 2. Adaptation pour les Tablettes (600px et plus) */
+@media (min-width: 600px) {
+    .ebook-grid {
+        grid-template-columns: repeat(2, 1fr); /* Deux colonnes */
+    }
+}
+
+/* 3. Adaptation pour les Desktop (992px et plus) */
+@media (min-width: 992px) {
+    .ebook-grid {
+        grid-template-columns: repeat(3, 1fr); /* Trois colonnes */
+    }
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family:Inter
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #38e07b;
+    color: white;
+    padding: 10px 0px;
+}
+header img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+}
+header p{
+    padding-left: 5px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 5px 0px;
+    font-size: smaller;
+    justify-content: space-around;
+}
+nav li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #38e07b;
+    white-space: nowrap;
+}
+.welcome{
+    background-image:url(femme-excitee-ravie-cheveux-afro-souleve-paume-yeux-pleins-bonheur-apres-avoir-recu-excellentes-nouvelles-detient-telephone-portable-porte-lunettes-lunettes-opt.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    text-align: center;
+    color: white;
+    padding: 25% 10%;
+}
+.welcome h2, .welcome p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7); 
+}
+.bouton{
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    max-width: 300px;
+    background-color: #38e07b;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 250px; 
+}
+.bouton a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+}
+.minicatalog{
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.indication{
+    padding-left: 10px;
+}
+.indication img{
+    width: 10%;
+    height: 10%;
+}
+.indication1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+}
+footer{
+    background-color: #38e07b;
+    text-align: center;
+    color: white;
+    padding: 10px 0px;
+    font-size: smaller;
+}

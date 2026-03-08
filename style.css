@@ -1,0 +1,513 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #38e07b;
+    color: white;
+    padding: 10px 0px;
+}
+header img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+}
+header p{
+    padding-left: 5px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 5px 0px;
+    font-size: smaller;
+    justify-content: space-around;
+    border-bottom: 5px solid #38e07b;
+}
+nav li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #38e07b;
+    white-space: nowrap;
+}
+nav :hover{
+    background-color: #66ec9c;
+    height: 100%;
+}
+.welcome{
+    background-image:url(Copilot_20251010_041702.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    text-align: center;
+    color: white;
+    padding: 25% 10%;
+    border-bottom: 5px solid #38e07b;
+}
+.welcome h2, .welcome p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7); 
+}
+.bouton{
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    max-width: 250px;
+    background-color: #38e07b;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: auto; 
+}
+.bouton a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+}
+/* Styles pour la section générale minicatalog */
+.minicatalog {
+    padding-top: 10px;
+    padding-left: 10px;
+    /* Ajoutez un padding-bottom si vous voulez plus d'espace sous le slider */
+    padding-bottom: 20px; 
+}
+
+/* Conteneur principal qui gère le défilement */
+.ebook-slider-container {
+    width: 100%; /* Prend toute la largeur disponible */
+    overflow-x: auto; /* Active le défilement horizontal si le contenu déborde */
+    -webkit-overflow-scrolling: touch; /* Améliore le défilement sur les appareils iOS */
+    white-space: nowrap; /* Empêche les images de passer à la ligne */
+    padding-bottom: 10px; /* Donne un peu d'espace si la scrollbar est visible */
+}
+
+/* Optionnel : Rendre la barre de défilement invisible pour une apparence plus épurée */
+.ebook-slider-container::-webkit-scrollbar {
+    display: none; /* Cache la scrollbar sur les navigateurs basés sur Webkit (Chrome, Safari) */
+}
+
+/* Le conteneur interne qui contient les images et qui va défiler */
+.ebook-slider {
+    display: flex; /* Utilise Flexbox pour aligner les images horizontalement */
+    gap: 15px; /* Espacement entre chaque image de livre */
+    padding: 0 10px; /* Padding sur les côtés pour que les premières/dernières images ne soient pas collées aux bords */
+    /* min-width: content; <- Cette ligne n'est généralement pas nécessaire si vous utilisez flex */
+}
+
+/* Styles pour chaque image de livre */
+.ebook-slider img {
+    /* Largeur et hauteur des couvertures. Ajustez selon vos images ! */
+    width: 120px; /* Exemple: Largeur fixe pour chaque couverture */
+    height: 180px; /* Exemple: Hauteur basée sur un ratio de livre (par ex. 1.5x la largeur) */
+    object-fit: cover; /* Assure que l'image couvre bien la zone sans déformation */
+    flex-shrink: 0; /* Empêche les images de rétrécir sur les petits écrans */
+    border-radius: 5px; /* Optionnel: bords légèrement arrondis */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Optionnel: une légère ombre pour un effet 3D */
+}
+.indication{
+    padding-left: 10px;
+    padding-top: 5px;
+    border-top: 5px solid #38e07b;
+}
+.indication img{
+    width: 10%;
+    height: 10%;
+}
+.indication1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+}
+footer{
+    background-color: #38e07b;
+    text-align: center;
+    color: white;
+    padding: 10px 0px;
+    font-size: smaller;
+}
+
+/*Catalogue*/
+/* --- Styles des Éléments de Structure (Titre & Boutons de Contact) --- */
+
+.title {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.title h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    font-size: 1.8em;
+}
+
+.bout {
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+.boutton {
+    padding: 8px 15px;
+    background-color: #38e07b;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.boutton a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- Styles de la Grille de Livres (Le Conteneur .livre) --- */
+
+.livre {
+    /* Utilise Flexbox pour la grille */
+    display: flex;
+    justify-content: center; /* **Centre la ligne de livres (corrigé)** */
+    flex-wrap: wrap; /* Permet le passage à la ligne sur mobile */
+    padding: 10px;
+    border-top: 5px solid #38e07b; /* La ligne verte de séparation */
+    padding-bottom: 100px; /* Espace pour ne pas cacher le panier flottant */
+}
+
+/* --- Styles des Cartes de Livre Individuelles (.mini) --- */
+
+.mini {
+    /* Utiliser Flexbox pour un alignement vertical et horizontal parfait dans la carte */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* **Centre tous les éléments enfants horizontalement (corrigé)** */
+   
+    margin: 10px;
+    padding: 10px;
+    max-width: 180px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    background-color: white;
+}
+
+.mini img {
+    width: 120px;
+    height: 180px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.mini h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+.mini .author, .mini .summary {
+    font-size: 0.85em;
+    color: #555;
+    /* Permet aux descriptions de différentes longueurs de ne pas décaler les boutons */
+    flex-grow: 1;
+}
+
+.mini .price {
+    font-weight: bold;
+    color: #38e07b;
+    margin: 8px 0;
+    font-size: 1.1em;
+}
+
+/* Style pour le bouton "Ajouter au panier" */
+.add-to-cart-btn {
+    width: 100%;
+    padding: 8px;
+    background-color: #38e07b;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #2fb868;
+}
+
+/* --- Styles du Panier Flottant (Corrigé pour l'affichage en Rectangle) --- */
+/* --- Styles du Panier Flottant (Le rectangle visible) --- */
+
+.panier-flottant {
+    position: fixed; /* Reste visible lorsque l'on fait défiler */
+    bottom: 20px; /* Distance du bas de l'écran */
+    right: 20px; /* Distance du côté droit */
+    width: 280px;
+   
+    /* Réduction de la hauteur du rectangle */
+    padding: 10px 15px; /* Moins de padding pour un rectangle moins haut */
+   
+    background-color: white;
+    border: 2px solid #38e07b; /* La bordure verte qui le rend visible */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Assure qu'il est toujours au-dessus du reste */
+    font-family: 'Inter', sans-serif;
+}
+.remove-btn{
+    color: red;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 10px;
+}
+/* Style pour le titre 'Votre Commande' */
+.panier-flottant h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1em; /* Légèrement réduit */
+    color: #38e07b;
+    border-bottom: 2px solid #38e07b;
+    padding-bottom: 5px;
+    margin-top: 5px; /* Petit ajustement pour ne pas coller au bord supérieur */
+    margin-bottom: 10px;
+}
+
+#panier-details {
+    max-height: 100px; /* Limite la hauteur de la liste pour réduire la taille totale du panier */
+    overflow-y: auto;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #ccc;
+    margin-bottom: 8px;
+    font-size: 0.9em; /* Texte plus petit pour gagner de la place */
+}
+
+#panier-total {
+    font-weight: bold;
+    font-size: 1em; /* Taille ajustée */
+    color: #38e07b;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+/* Assurer que les éléments de la liste sont compacts */
+.panier-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9em;
+    margin-bottom: 3px;
+}
+
+/* Style du bouton WhatsApp */
+#commander-whatsapp {
+    width: 100%;
+    padding: 8px; /* Hauteur réduite pour le bouton */
+    background-color: #38e07b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+#commander-whatsapp:disabled {
+    background-color: #a4a4a4;
+    cursor: not-allowed;
+}
+
+/*Coaching privé*/
+/* --- Styles de base (Assurer la continuité) --- */
+body {
+    font-family: 'Inter', sans-serif; 
+}
+h2, legend {
+    font-family: 'Montserrat', sans-serif;
+}
+/* Note : Les styles de header, nav, footer doivent être définis précédemment */
+
+/* --- 1. Section Introduction et Pitch --- */
+.coaching-intro-section {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.coaching-intro-section h2 {
+    font-size: 1.8em;
+    color: #38e07b; 
+    margin-bottom: 15px;
+}
+
+.coaching-intro-section p {
+    max-width: 800px;
+    margin: 0 auto 30px auto; 
+    line-height: 1.6;
+    color: #444;
+}
+
+/* --- 2. Formulaire d'Inscription au Coaching --- */
+.coaching-form-container {
+    padding: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    border: 2px solid #38e07b; 
+    border-radius: 10px;
+    background-color: #f9fffb;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+legend {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #38e07b;
+    padding-bottom: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+label {
+    display: block; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"], 
+input[type="tel"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-family: 'Inter', sans-serif;
+}
+
+/* Bouton d'envoi du formulaire */
+input[type="submit"] {
+    width: 100%;
+    margin-top: 30px;
+    padding: 12px;
+    background-color: #38e07b;
+    color: white;
+    border: none;
+    border-radius: 30px; 
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #2fb868; 
+}
+
+/* --- 3. Formulaire de Demande de Livre --- */
+.book-request-form {
+    padding: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.book-request-form legend {
+    color: #333;
+    font-size: 1.2em;
+    padding-bottom: 15px;
+}
+
+.book-request-form input[type="text"] {
+    max-width: 70%; /* Laisse de la place pour le bouton */
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.book-request-form input[type="submit"] {
+    width: auto; 
+    padding: 10px 20px;
+    vertical-align: middle;
+    margin-top: 0;
+}
+
+/* Responsivité du Formulaire de Recherche (Mobile) */
+@media (max-width: 480px) {
+    .book-request-form input[type="text"],
+    .book-request-form input[type="submit"] {
+        max-width: 100%;
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+/* --- 4. Section À Propos --- */
+.about-section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    border-top: 1px solid #ddd;
+}
+
+.about-section h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    text-align: justify;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+.txt1{
+    text-align: left;
+}
+.txt2{
+    text-align: center;
+}
+/* --- Styles pour les boutons d'action des formulaires (Coaching et Recherche de livre) --- */
+
+/* Cible les boutons standards (form-submit-btn) et maintient la compatibilité avec l'ancien input[type="submit"] */
+.coaching-form-container input[type="submit"], 
+.book-request-form input[type="submit"],
+.form-submit-btn 
+{
+    /* Positionnement et dimensions */
+    display: block; /* Prend toute la largeur disponible */
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px; /* Sépare le bouton du dernier champ de saisie */
+    
+    /* Couleurs et bordures */
+    background-color: #38e07b; /* Couleur verte de Lady MC Motivation */
+    color: white;
+    border: none;
+    border-radius: 25px; /* Bordures très arrondies */
+    
+    /* Typographie */
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    
+    /* Animation au survol */
+    transition: background-color 0.3s ease; 
+}
+
+/* Effet au survol (Feedback visuel) */
+.form-submit-btn:hover {
+    background-color: #2fb868; /* Vert légèrement plus foncé au survol */
+}

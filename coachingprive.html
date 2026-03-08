@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <title>Coaching Privé - MC MOTIVATION</title>
+</head>
+<body>
+    <header>
+        <img src="Blue Grey Minimalist Music YouTube Channel Logo (1)_transcpr.jpg" alt="Logo MC Motivation">
+        <p><em>MC MOTIVATION </em>ebook-store</p>
+    </header>
+    <nav>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="coachingprive.html">Coaching Privé</a></li>
+    </nav>
+
+    <main>
+        <div class="coaching-intro-section">
+            <h2>Besoin d'un coaching privé personnalisé ?</h2>
+            <p class="txt1">
+                <strong>STOPPEZ l'auto-sabotage</strong>, les doutes et la procrastination.
+                Vous avez lu les e-books, vous avez la théorie, mais vous 
+                stagnez dans la mise en pratique ? Le secret pour passer au 
+                niveau supérieur n'est pas plus de lecture, mais une <strong>ACTION 
+                ciblée et responsable.</strong>
+                <br>
+                <br>
+                Lady MC Motivation vous propose un <strong>accompagnement individuel
+                intensif</strong> pour débloquer votre plein potentiel. Que ce soit 
+                pour atteindre l'indépendance financière, lancer un projet, 
+                ou maîtriser de nouvelles habitudes, bénéficiez de <strong>stratégies
+                sur mesure</strong> et d'une <strong>redevabilité sans faille</strong> pour garantir 
+                vos résultats. C'est l'étape ultime pour transformer la 
+                théorie en réussite concrète.</p>
+        </div>
+
+        <div class="coaching-form-container">
+            <form id="form-coaching">
+                <fieldset>
+                    <legend>Inscrivez-vous pour le coaching privé</legend>
+                    <label for="nom">Quel est votre nom ?</label>
+                    <input type="text" name="nom" id="nom" required>
+                    
+                    <label for="prenom">Quel est votre prénom ?</label>
+                    <input type="text" name="prenom" id="prenom" required>
+                    
+                    <label for="numero">Votre numéro de téléphone</label>
+                    <input type="tel" name="num" id="num" required>
+                    
+                    <label for="email">Votre email</label>
+                    <input type="email" name="mail" id="mail" required>
+                    
+                    <button type="button" class="form-submit-btn" onclick="envoyerCoaching()">
+                        Envoyer ma demande
+                    </button>
+                </fieldset>
+            </form>
+        </div>
+
+        <form class="book-request-form" id="recherche-livre">
+            <legend>Vous ne trouvez pas votre livre ?</legend>
+            <label for="livre" class="sr-only">Nom du livre recherché</label>
+            <input type="text" name="livre" id="livre" placeholder="Entrez le titre du livre...">
+            
+            <button type="button" class="form-submit-btn" onclick="envoyerRechercheLivre()">
+                Envoyer
+            </button>
+        </form>
+        
+        <div class="about-section">
+            <h2>À propos de Lady MC Motivation</h2>
+            <p class="txt2">Plus qu'une boutique d'e-books, Lady MC Motivation 
+            est la communauté des bâtisseurs de destin. Fondée
+            sur la conviction que tout le monde peut transformer
+            sa vie grâce à l'état d'esprit et aux méthodes prouvées,
+            nous ne partageons que les outils qui génèrent des
+            résultats réels.
+            <br>
+            <br>
+            Lady MC, votre coach principale, est une experte en
+            psychologie de la réussite et en méthodes d'efficacité
+            personnelle testées sur le terrain. Après avoir
+            elle-même franchi de nombreux obstacles pour atteindre
+            ses objectifs, elle se consacre désormais à guider les
+            personnes ambitieuses, comme vous, à travers des plans
+            d'action clairs. Notre mission est simple : vous donner
+            l'élan, la clarté et la discipline nécessaires pour que
+            votre réussite ne soit plus une question de chance, mais
+            une certitude.</p>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Lady MC Motivation. Tous droits réservés.</p>
+    </footer> 
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <title>Catalogue - MC MOTIVATION</title>
+</head>
+<body>
+    <header>
+        <img src="Blue Grey Minimalist Music YouTube Channel Logo (1)_transcpr.jpg" alt="Logo MC Motivation">
+        <p><em>MC MOTIVATION </em>ebook-store</p>
+    </header>
+    <nav>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="coachingprive.html">Coaching Privé</a></li>
+    </nav>
+
+    <div id="panier-flottant" class="panier-flottant">
+        <div id="panier-details">
+            Votre panier est vide.
+        </div>
+        <div id="panier-total">
+            Total: <span id="total-prix">0.00 €</span>
+        </div>
+       
+        <button id="commander-whatsapp" onclick="finaliserCommande()" disabled>
+            Commander via WhatsApp
+        </button>
+    </div>
+    <div class="title">
+        <h2>Notre Collection d'E-books pour vous Propulser</h2>
+    </div>
+   
+    <div class="bout">
+        <button class="boutton">
+            <a href="coachingprive.html#recherche-livre">Vous ne trouvez pas un livre ?</a>
+        </button>
+    </div>
+   
+    <div class="livre">
+        <div class="mini" data-nom-livre="Père Riche, Père Pauvre" data-prix="1500">
+            <img src="th.jpg" alt="Couverture Père Riche, Père Pauvre">
+            <h3>Père Riche, Père Pauvre</h3>
+            <p class="author">Robert Kiyosaki</p>
+            <p class="summary">La différence entre travailler pour l'argent et faire travailler l'argent.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Réfléchissez et Devenez Riche" data-prix="1500">
+            <img src="téléchargement.png" alt="Couverture Réfléchissez et Devenez Riche">
+            <h3>Réfléchissez et Devenez Riche</h3>
+            <p class="author">Napoleon Hill</p>
+            <p class="summary">Les 13 étapes pour transformer vos désirs en réalité financière.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+
+        <div class="mini" data-nom-livre="Comment parler en public ?" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 170925.png" alt="Couverture Livre X">
+            <h3>Comment parler en public ?</h3>
+            <p class="author">Dale Canergie</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="10 points clés pour réussir" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 171017.png" alt="Couverture Livre X">
+            <h3>10 points clés pour réussir</h3>
+            <p class="author">Jean-Philippe Tixier</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="5 minutes pour convaincre" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 171101.png" alt="Couverture Livre X">
+            <h3>5 minutes pour convaincre</h3>
+            <p class="author">Jean-Claude MARTIN</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>  
+        <div class="mini" data-nom-livre="Les 48 lois du pouvoir" data-prix="1500">
+            <img src="9782848992549_large.jpg" alt="Couverture Livre X">
+            <h3>Les 48 lois du pouvoir</h3>
+            <p class="author">Robert Greene</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Réinventer votre vie" data-prix="1000">
+            <img src="Capture d'écran 2025-10-11 164925.png" alt="Couverture Livre X">
+            <h3>Réinventer votre vie</h3>
+            <p class="author">Arnaud COLLERY</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="De Zéro à Millionnaire" data-prix="1500">
+            <img src="Capture d'écran 2025-10-10 234731.png" alt="Couverture Livre X">
+            <h3>De Zéro à Millionnaire</h3>
+            <p class="author">Nicolas Bérubé</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Le pouvoir de la psychologie" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 234658.png" alt="Couverture Livre X">
+            <h3>Le pouvoir de la psychologie</h3>
+            <p class="author">Robert MERCIER</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Le chemin de la fortune" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 230303.png" alt="Couverture Livre X">
+            <h3>Le chemin de la fortune</h3>
+            <p class="author">Benjamin Franklin</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Les 7 clés du leadership" data-prix="1500">
+            <img src="Capture d'écran 2025-10-10 230206.png" alt="Couverture Livre X">
+            <h3>Les 7 clés du leadership</h3>
+            <p class="author">Philippe Wattier</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="PLUS RIEN NE POURRA ME BLESSER" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 230111.png" alt="Couverture Livre X">
+            <h3>PLUS RIEN NE POURRA ME BLESSER</h3>
+            <p class="author">David GOGGINS</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="RESPIRER" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 225934.png" alt="Couverture Livre X">
+            <h3>RESPIRER</h3>
+            <p class="author">James NESTOR</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Scintillez" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 225858.png" alt="Couverture Livre X">
+            <h3>Scintillez</h3>
+            <p class="author">Doreen Virtue</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Si tu veux changer ta vie commence par faire ton lit" data-prix="1000">
+            <img src="Capture d'écran 2025-10-10 225806.png" alt="Couverture Livre X">
+            <h3>Si tu veux changer ta vie commence par faire ton lit</h3>
+            <p class="author">WILLIAM H.MCRAVEN</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Une Mémoire au Top" data-prix="1500">
+            <img src="Capture d'écran 2025-10-10 225713.png" alt="Couverture Livre X">
+            <h3>Une Mémoire au Top</h3>
+            <p class="author">Jean-Yves PONCE</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Le Mindset" data-prix="1500">
+            <img src="Capture d'écran 2025-10-10 171426.png" alt="Couverture Livre X">
+            <h3>Le Mindset</h3>
+            <p class="author">Kevin Sore</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="20 secrets pour gérer son argent" data-prix="1500">
+            <img src="Capture d'écran 2025-10-10 234555.png" alt="Couverture Livre X">
+            <h3>20 secrets pour gérer son argent </h3>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 500 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="DEEP WORK" data-prix="1000">
+            <img src="images (1).jpg" alt="Couverture Livre X">
+            <h3>DEEP WORK</h3>
+            <p class="author">Cal Newport</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+        <div class="mini" data-nom-livre="Le jeune entrepreneur Africain" data-prix="1000">
+            <img src=" Capture d'écran 2025-10-10 171256.png" alt="Couverture Livre X">
+            <h3>Le jeune entrepreneur Africain</h3>
+            <p class="author">Claudel NOUBISSIE</p>
+            <p class="summary">Description du contenu à ajouter ici.</p>
+            <p class="price">1 000 FCFA</p>
+            <button class="add-to-cart-btn" onclick="ajouterAuPanier(this)">Ajouter au panier</button>
+        </div>
+    </div>
+   
+    <footer>
+        <p>&copy; 2025 Lady MC Motivation. Tous droits réservés.</p>
+    </footer>
+   
+    <script src="script.js"></script>
+</body>
+</html>
